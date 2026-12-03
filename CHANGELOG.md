@@ -1,5 +1,10 @@
 # bedrock-service-context-store ChangeLog
 
+## 13.3.0 - 2026-12-dd
+
+### Changed
+- Use `@bedrock/service-core@12`.
+
 ## 13.2.0 - 2025-07-26
 
 ### Changed
